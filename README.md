@@ -75,3 +75,4 @@ Uninstall 5.2, restore the backed-up `%APPDATA%\Algoriddim\djay` folder, and rei
 Algoriddim and djay are trademarks of Algoriddim GmbH. Windows is a trademark of Microsoft Corporation. This page describes the Windows release of Djay Pro AI; feature availability and behavior may differ on other platforms.
 
 <!-- m:9c54951c67 -->
+
